@@ -1,152 +1,204 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Обо мне</title>
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-en="Daniil · Game portfolio">Даниил · Портфолио игр</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <nav>
-    <ul class="menu">
-      <li><a href="#home">Главная</a></li>
-      <li><a href="#projects">Работы</a></li>
-      <li><a href="#contacts">Контакты</a></li>
-
-      <button id="theme-toggle" class="theme-button">
-        <svg id="theme-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <!-- Иконка солнца/луны -->
-          <path d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
-        </svg>
-      </button>
-    </ul>
+    <a class="brand" href="#home">Torie<span>.</span></a>
+    <div class="links">
+      <a href="#home" data-en="About">Обо мне</a>
+      <a href="#projects" data-en="Games">Игры</a>
+      <a href="#contacts" data-en="Contact">Контакты</a>
+    </div>
+    <div class="controls">
+      <button id="language" type="button" lang="en">English</button>
+      <button id="theme-toggle" type="button" aria-label="Тёмная тема" aria-pressed="false">◐</button>
+    </div>
   </nav>
-
   <main>
     <section id="home">
-      <h2>Добро пожаловать!<br>
-      Даниил - Разработка игр на Unity. </h2>
-      <p> Делаю короткие инди-игры. Люблю экспериментировать с механиками и участвовать в геймджемах </p> 
-      <p> Изучаю языки программирования: </p>
-        <ul>
-            <li>Python</li>
-            <li>C++</li>
-            <li>C#</li>
-        </ul> 
-    </p>
+      <h1 data-en="Hi, I’m Daniil.">Привет, я Даниил.</h1>
+      <p class="intro" data-en="I make short indie games in Unity">Я делаю короткие инди-игры на Unity</p>
+      <p data-en="I take part in game jams regularly to practise building prototypes quickly and working to a deadline. I’m learning how to structure my projects and trying new things. I’m studying Python, C++ and C#.">Оттачиваю быстрое прототипирование и работу в дедлайнах через регулярное участие в геймджемах. Учусь строить архетиктуру проектов и изучаю новое. Изучаемые языки программирования: Python, C++ и C#.</p>
     </section>
-
     <section id="projects">
-      <h2>Творчество</h2>
-      <h3>Игры:</h3>
-      <ul>
-        <li> <a href="https://chaiteam.itch.io/banana-in-hell-escape" target="_blank"> Banana In Hell Escape </a> </li>
-        <small>
-            Первая игра, которую я выложил. <br>
-            По итогу, из-за проверки модерации она в списке участников не появилась. <br>
-            Сделана за 2 дня. <br>
-        </small>
-
-        <br>
-        <br>
-        <li> <a href="https://chaiteam.itch.io/2d-runner" target="_blank"> 2D Runner </a> </li>
-        <small>
-            Runner игра, познакомился с механикой бесконечной генерации. <br> 
-            Сделана за 2-3 дня. <br>
-        </small>
-
-        <br>
-        <br>
-        <li> <a href="https://chaiteam.itch.io/winter-adventure" target="_blank"> Winter Adventure </a> </li>
-        <small>
-            Платформер. Сделан на зимний геймджем за 2 дня. <br>
-        </small>
-
-        <br>
-        <br>
-        <li> <a href="https://chaiteam.itch.io/trip-to-the-pharmacy" target="_blank"> Trip To The Pharmacy </a> </li>
-        <small>
-            Сделана за 3 дня. Похожа на Winter Adventure. <br>
-        </small>
-
-        <br>
-        <br>
-        <li> <a href="https://chaiteam.itch.io/are-you-a-weapon" target="_blank"> Are You Weapon? </a> </li>
-        <small>
-            Игра была сделана за 3 дня для одного из геймджемов.<br>
-            Отстреливаешься от белых квадратов, пытаешься пройти как можно больше волн.<br>
-        </small>
-
-        <br>
-        <br>
-        <li> <a href="https://chaiteam.itch.io/obunga" target="_blank"> Night With Obunga </a> </li>
-        <small>
-            Игру делал 2-3 недели. Пытался повторить стилистику игры FNAF.<br>
-            Впервые работал с 3D. <br>
-        </small>
-
-        <br>
-        <br>
-        <li> <a href="https://chaiteam.itch.io/rams-office" target="_blank"> Rams office </a> </li>
-        <small>
-            Игра сделана на геймджем за 3 дня с коммандой.<br>
-        </small>
-
-        <br>
-        <br>
-        <li> <a href="https://chaiteam.itch.io/dementia" target="_blank"> Dementia </a> </li>
-        <small>
-            Игру делал почти 2 года. Самая длинная по сравнению с остальным. <br>
-            Во время разработки решил создать свой телеграм канал и продвигать ее. <br>
-        </small>
-
-        <br>
-        <br>
-        <li> <a href="https://t.me/GameDevInsights" target="_blank"> Market game </a> </li>
-        <small>
-            (Ссылка на телеграм с игрой) <br>
-            Сейчас делаю игру про гипермаркет. <br>
-            В ней нужно помогать покупателям с разными проблемами. <br>
-            Она про искупление души. <br>
-            Цель игры - помочь как можно большему числу покупателей. <br>
-            По итогу, если поможешь нужному проценту людей - искупишься и попадешь в рай. <br>
-        </small>
-      </ul>
-      <p>
-        Информация перенесена с другого сайта, поэтому кого заинтерисовало <br>
-        Можете посмотреть больше информации на <a href="https://tbpotw.github.io/games/" target="_blank"> сайте</a>.
-      </p>
+      <h2 data-en="Games">Игры</h2>
+      <div class="games">
+        <article>
+          <a href="https://chaiteam.itch.io/banana-in-hell-escape" target="_blank" rel="noopener">
+            <h3>Banana In Hell Escape <span aria-hidden="true">↗</span></h3>
+          </a>
+          <p data-en="My first published game took two days to make. A banana jumps between platforms and climbs ladders in search of a portal. Moderation took long enough that the game missed the jam listing. Later I added a skin shop and a guide to the enemies.">Моя первая опубликованная игра, сделанная за два дня. Банан прыгает между платформами и взбирается по лестницам в поисках портала. Из-за проверки модерации игра так и не попала в список участников джема. Позже я добавил магазин скинов и справочник по врагам.</p>
+          <div class="gallery">
+            <div class="gallery-strip" id="shots-banana-in-hell-escape">
+              <a href="https://img.itch.zone/aW1hZ2UvMTE2NTcxOC82Nzg2MDc1LnBuZw==/original/b4MPli.png"><img src="screenshots/banana-in-hell-escape-1.png" loading="lazy" alt="Banana In Hell Escape — снимок 1" data-alt-en="Banana In Hell Escape — screenshot 1"></a>
+              <a href="https://img.itch.zone/aW1hZ2UvMTE2NTcxOC84ODQ1NzkwLnBuZw==/original/8bWZhd.png"><img src="screenshots/banana-in-hell-escape-2.png" loading="lazy" alt="Banana In Hell Escape — снимок 2" data-alt-en="Banana In Hell Escape — screenshot 2"></a>
+              <a href="https://img.itch.zone/aW1hZ2UvMTE2NTcxOC84ODQ2ODc2LnBuZw==/original/Naq3ev.png"><img src="screenshots/banana-in-hell-escape-3.png" loading="lazy" alt="Banana In Hell Escape — снимок 3" data-alt-en="Banana In Hell Escape — screenshot 3"></a>
+              <a href="https://img.itch.zone/aW1hZ2UvMTE2NTcxOC84ODQ2ODgwLnBuZw==/original/FSF5ao.png"><img src="screenshots/banana-in-hell-escape-4.png" loading="lazy" alt="Banana In Hell Escape — снимок 4" data-alt-en="Banana In Hell Escape — screenshot 4"></a>
+              <a href="https://img.itch.zone/aW1hZ2UvMTE2NTcxOC84ODQ1NzIyLnBuZw==/original/x%2B4y%2Fz.png"><img src="screenshots/banana-in-hell-escape-5.png" loading="lazy" alt="Banana In Hell Escape — снимок 5" data-alt-en="Banana In Hell Escape — screenshot 5"></a>
+              <a href="https://img.itch.zone/aW1hZ2UvMTE2NTcxOC84ODQ2ODg0LnBuZw==/original/%2F6mWcK.png"><img src="screenshots/banana-in-hell-escape-6.png" loading="lazy" alt="Banana In Hell Escape — снимок 6" data-alt-en="Banana In Hell Escape — screenshot 6"></a>
+              <a href="https://img.itch.zone/aW1hZ2UvMTE2NTcxOC84ODQ2OTE3LnBuZw==/original/gQZ2qr.png"><img src="screenshots/banana-in-hell-escape-7.png" loading="lazy" alt="Banana In Hell Escape — снимок 7" data-alt-en="Banana In Hell Escape — screenshot 7"></a>
+              <a href="https://img.itch.zone/aW1hZ2UvMTE2NTcxOC83MDA0MTU4LnBuZw==/original/OORUpt.png"><img src="screenshots/banana-in-hell-escape-8.png" loading="lazy" alt="Banana In Hell Escape — снимок 8" data-alt-en="Banana In Hell Escape — screenshot 8"></a>
+              <a href="https://img.itch.zone/aW1hZ2UvMTE2NTcxOC84NTQzMDU4LnBuZw==/original/EGfxEt.png"><img src="screenshots/banana-in-hell-escape-9.png" loading="lazy" alt="Banana In Hell Escape — снимок 9" data-alt-en="Banana In Hell Escape — screenshot 9"></a>
+            </div>
+            <button type="button" class="gallery-next" hidden aria-controls="shots-banana-in-hell-escape" aria-label="Следующие снимки — Banana In Hell Escape" data-label-en="Next screenshots — Banana In Hell Escape">&gt;</button>
+          </div>
+        </article>
+        <article>
+          <a href="https://chaiteam.itch.io/2d-runner" target="_blank" rel="noopener">
+            <h3>2D Runner <span aria-hidden="true">↗</span></h3>
+          </a>
+          <p data-en="An alien runs an endless obstacle course. I spent two or three days making this runner and learning how to generate the track as the player moves.">Инопланетянин бежит вперёд и уворачивается от препятствий. За два-три дня работы над этим раннером я впервые разобрался, как генерировать трассу прямо во время забега.</p>
+          <div class="gallery">
+            <div class="gallery-strip" id="shots-2d-runner">
+              <a href="https://img.itch.zone/aW1hZ2UvMTYzMjkxNy85NTk5Nzc2LnBuZw==/original/DcfYt9.png"><img src="screenshots/2d-runner-1.png" loading="lazy" alt="2D Runner — снимок 1" data-alt-en="2D Runner — screenshot 1"></a>
+              <a href="https://img.itch.zone/aW1hZ2UvMTYzMjkxNy85NTk5Nzc4LnBuZw==/original/BiryzD.png"><img src="screenshots/2d-runner-2.png" loading="lazy" alt="2D Runner — снимок 2" data-alt-en="2D Runner — screenshot 2"></a>
+              <a href="https://img.itch.zone/aW1hZ2UvMTYzMjkxNy85NTk5NzgxLnBuZw==/original/zesIT6.png"><img src="screenshots/2d-runner-3.png" loading="lazy" alt="2D Runner — снимок 3" data-alt-en="2D Runner — screenshot 3"></a>
+            </div>
+            <button type="button" class="gallery-next" hidden aria-controls="shots-2d-runner" aria-label="Следующие снимки — 2D Runner" data-label-en="Next screenshots — 2D Runner">&gt;</button>
+          </div>
+        </article>
+        <article>
+          <a href="https://chaiteam.itch.io/winter-adventure" target="_blank" rel="noopener">
+            <h3>Winter Adventure <span aria-hidden="true">↗</span></h3>
+          </a>
+          <p data-en="An evil Santa has stolen New Year. Getting it back involves two levels of platforming, collecting presents and throwing spoons. I made this one for a winter game jam. I had about ten hours to build it before the jam closed.">Злой Дед Мороз украл Новый год. Чтобы вернуть праздник, предстоит пройти два уровня, собрать подарки и научиться метать ложки. Этот платформер я сделал для зимнего геймджема. На разработку у меня было около десяти часов.</p>
+          <div class="gallery">
+            <div class="gallery-strip" id="shots-winter-adventure">
+              <a href="https://img.itch.zone/aW1hZ2UvMTg1NTg2OS8xMDg5NzY4MC5wbmc=/original/KgXUx1.png"><img src="screenshots/winter-adventure-1.png" loading="lazy" alt="Winter Adventure — снимок 1" data-alt-en="Winter Adventure — screenshot 1"></a>
+            </div>
+          </div>
+        </article>
+        <article>
+          <a href="https://chaiteam.itch.io/trip-to-the-pharmacy" target="_blank" rel="noopener">
+            <h3>Trip To The Pharmacy <span aria-hidden="true">↗</span></h3>
+          </a>
+          <p data-en="Your prescription has run out. With limited time, you visit pharmacies and uncover the secrets of a small town. I made this game in three days. An update added a choice of playable characters.">Лекарство закончилось, а времени на поиски мало. Игрок обходит аптеки и по пути раскрывает секреты маленького города. На разработку ушло три дня. В обновлении появилась возможность выбрать персонажа.</p>
+          <div class="gallery">
+            <div class="gallery-strip" id="shots-trip-to-the-pharmacy">
+              <a href="https://img.itch.zone/aW1hZ2UvMTY0NjI0Ni85Njg0NzQ0LnBuZw==/original/JkBWiN.png"><img src="screenshots/trip-to-the-pharmacy-1.png" loading="lazy" alt="Trip To The Pharmacy — снимок 1" data-alt-en="Trip To The Pharmacy — screenshot 1"></a>
+              <a href="https://img.itch.zone/aW1hZ2UvMTY0NjI0Ni85Njg0NzYxLnBuZw==/original/krQAjh.png"><img src="screenshots/trip-to-the-pharmacy-2.png" loading="lazy" alt="Trip To The Pharmacy — снимок 2" data-alt-en="Trip To The Pharmacy — screenshot 2"></a>
+              <a href="https://img.itch.zone/aW1hZ2UvMTY0NjI0Ni85Njg0NzY3LnBuZw==/original/%2Fbm52L.png"><img src="screenshots/trip-to-the-pharmacy-3.png" loading="lazy" alt="Trip To The Pharmacy — снимок 3" data-alt-en="Trip To The Pharmacy — screenshot 3"></a>
+              <a href="https://img.itch.zone/aW1hZ2UvMTY0NjI0Ni85Njg0NzQ1LnBuZw==/original/DH%2BkUy.png"><img src="screenshots/trip-to-the-pharmacy-4.png" loading="lazy" alt="Trip To The Pharmacy — снимок 4" data-alt-en="Trip To The Pharmacy — screenshot 4"></a>
+              <a href="https://img.itch.zone/aW1hZ2UvMTY0NjI0Ni85Njg0NzQ2LnBuZw==/original/q5rCXz.png"><img src="screenshots/trip-to-the-pharmacy-5.png" loading="lazy" alt="Trip To The Pharmacy — снимок 5" data-alt-en="Trip To The Pharmacy — screenshot 5"></a>
+            </div>
+            <button type="button" class="gallery-next" hidden aria-controls="shots-trip-to-the-pharmacy" aria-label="Следующие снимки — Trip To The Pharmacy" data-label-en="Next screenshots — Trip To The Pharmacy">&gt;</button>
+          </div>
+        </article>
+        <article>
+          <a href="https://chaiteam.itch.io/are-you-a-weapon" target="_blank" rel="noopener">
+            <h3>Are You Weapon? <span aria-hidden="true">↗</span></h3>
+          </a>
+          <p data-en="Fight off as many waves as you can and make time to reload. I made this game in three days for a game jam. Use W and S to move, left-click to fire and press E to reload. There are several weapons to choose from.">Отстреливаетесь и держитесь как можно больше волн и успевать перезаряжаться. Игру я сделал за три дня для геймджема. Двигайтесь клавишами W и S, стреляйте левой кнопкой мыши и нажимайте E для перезарядки. Есть несколько видов оружия</p>
+          <div class="gallery">
+            <div class="gallery-strip" id="shots-are-you-a-weapon">
+              <a href="https://img.itch.zone/aW1hZ2UvMjIwNjY3NS8xMzA4NDk3My5wbmc=/original/ykKPcM.png"><img src="screenshots/are-you-a-weapon-1.png" loading="lazy" alt="Are You Weapon? — снимок 1" data-alt-en="Are You Weapon? — screenshot 1"></a>
+              <a href="https://img.itch.zone/aW1hZ2UvMjIwNjY3NS8xMzA0ODIyMS5wbmc=/original/8UonWW.png"><img src="screenshots/are-you-a-weapon-2.png" loading="lazy" alt="Are You Weapon? — снимок 2" data-alt-en="Are You Weapon? — screenshot 2"></a>
+              <a href="https://img.itch.zone/aW1hZ2UvMjIwNjY3NS8xMzE4NDU3MS5wbmc=/original/CgUQP4.png"><img src="screenshots/are-you-a-weapon-3.png" loading="lazy" alt="Are You Weapon? — снимок 3" data-alt-en="Are You Weapon? — screenshot 3"></a>
+              <a href="https://img.itch.zone/aW1hZ2UvMjIwNjY3NS8xMzE4NDczMC5wbmc=/original/J9x6um.png"><img src="screenshots/are-you-a-weapon-4.png" loading="lazy" alt="Are You Weapon? — снимок 4" data-alt-en="Are You Weapon? — screenshot 4"></a>
+              <a href="https://img.itch.zone/aW1hZ2UvMjIwNjY3NS8xMzE4NDc1MC5wbmc=/original/kKTaxL.png"><img src="screenshots/are-you-a-weapon-5.png" loading="lazy" alt="Are You Weapon? — снимок 5" data-alt-en="Are You Weapon? — screenshot 5"></a>
+            </div>
+            <button type="button" class="gallery-next" hidden aria-controls="shots-are-you-a-weapon" aria-label="Следующие снимки — Are You Weapon?" data-label-en="Next screenshots — Are You Weapon?">&gt;</button>
+          </div>
+        </article>
+        <article>
+          <a href="https://chaiteam.itch.io/obunga" target="_blank" rel="noopener">
+            <h3>Night With Obunga <span aria-hidden="true">↗</span></h3>
+          </a>
+          <p data-en="My first 3D project was inspired by Five Nights at Freddy’s. Obunga is inside the house. Watch ten cameras and decide when to hide in the wardrobe to make it to 7 a.m. Development took two or three weeks. If Obunga appears on camera nine, switch off the lights and your flashlight before hiding. I’m thinking about making a remaster.">Моя первая игра в 3D, вдохновлённая Five Nights at Freddy’s. Обунга пробрался в дом. До семи утра нужно следить за десятью камерами и вовремя прятаться в шкафу. Разработка заняла две-три недели. Если Обунга появился на девятой камере, погасите свет и выключите фонарик, прежде чем спрятаться. Подумываю сделать ремастер.</p>
+          <div class="gallery">
+            <div class="gallery-strip" id="shots-obunga">
+              <a href="https://img.itch.zone/aW1hZ2UvMjM3NTk3NS8xNDA3MDA4OS5wbmc=/original/Eqg3bF.png"><img src="screenshots/obunga-1.png" loading="lazy" alt="Night With Obunga — снимок 1" data-alt-en="Night With Obunga — screenshot 1"></a>
+              <a href="https://img.itch.zone/aW1hZ2UvMjM3NTk3NS8xNDA3MDA4OC5wbmc=/original/ydrOGo.png"><img src="screenshots/obunga-2.png" loading="lazy" alt="Night With Obunga — снимок 2" data-alt-en="Night With Obunga — screenshot 2"></a>
+              <a href="https://img.itch.zone/aW1hZ2UvMjM3NTk3NS8xNDA3MDA5MC5wbmc=/original/K58QrZ.png"><img src="screenshots/obunga-3.png" loading="lazy" alt="Night With Obunga — снимок 3" data-alt-en="Night With Obunga — screenshot 3"></a>
+              <a href="https://img.itch.zone/aW1hZ2UvMjM3NTk3NS8xNDA3MDA5MS5wbmc=/original/guGYf7.png"><img src="screenshots/obunga-4.png" loading="lazy" alt="Night With Obunga — снимок 4" data-alt-en="Night With Obunga — screenshot 4"></a>
+            </div>
+            <button type="button" class="gallery-next" hidden aria-controls="shots-obunga" aria-label="Следующие снимки — Night With Obunga" data-label-en="Next screenshots — Night With Obunga">&gt;</button>
+          </div>
+        </article>
+        <article>
+          <a href="https://chaiteam.itch.io/rams-office" target="_blank" rel="noopener">
+            <h3>Rams office <span aria-hidden="true">↗</span></h3>
+          </a>
+          <p data-en="On your first day at a failing company, you discover that employees have been disappearing. The boss blames automation. My team and I built this office horror game during a three-day jam. Some desks have enough room underneath to hide.">В первый день на новой работе выясняется, что коллеги исчезают, а начальник объясняет всё автоматизацией. Мы с командой сделали этот офисный хоррор за три дня для геймджема. Под некоторыми столами можно спрятаться.</p>
+          <div class="gallery">
+            <div class="gallery-strip" id="shots-rams-office">
+              <a href="https://img.itch.zone/aW1hZ2UvMzU0OTQ3NC8yMTEzNTY1Mi5wbmc=/original/L6eq6j.png"><img src="screenshots/rams-office-1.png" loading="lazy" alt="Rams office — снимок 1" data-alt-en="Rams office — screenshot 1"></a>
+              <a href="https://img.itch.zone/aW1hZ2UvMzU0OTQ3NC8yMTEzNTY0OS5wbmc=/original/bhw%2BQu.png"><img src="screenshots/rams-office-2.png" loading="lazy" alt="Rams office — снимок 2" data-alt-en="Rams office — screenshot 2"></a>
+              <a href="https://img.itch.zone/aW1hZ2UvMzU0OTQ3NC8yMTEzNTY1MC5wbmc=/original/aGo%2FM0.png"><img src="screenshots/rams-office-3.png" loading="lazy" alt="Rams office — снимок 3" data-alt-en="Rams office — screenshot 3"></a>
+              <a href="https://img.itch.zone/aW1hZ2UvMzU0OTQ3NC8yMTEzNTY1MS5wbmc=/original/O6oLKl.png"><img src="screenshots/rams-office-4.png" loading="lazy" alt="Rams office — снимок 4" data-alt-en="Rams office — screenshot 4"></a>
+            </div>
+            <button type="button" class="gallery-next" hidden aria-controls="shots-rams-office" aria-label="Следующие снимки — Rams office" data-label-en="Next screenshots — Rams office">&gt;</button>
+          </div>
+        </article>
+        <article>
+          <a href="https://chaiteam.itch.io/dementia" target="_blank" rel="noopener">
+            <h3>Dementia <span aria-hidden="true">↗</span></h3>
+          </a>
+          <p data-en="In this psychological horror game, familiar objects go missing or turn up in unexpected places. I spent nearly two years on it and started a Telegram development diary along the way. There are two endings, with about 45 minutes to the first. Check your journal to see what you still need to do. The game is playable in English and Russian. I’m not quite happy with how it turned out. Maybe someday I’ll make the game I originally had in mind.">В этом психологическом хорроре привычные вещи начинают исчезать или менять место. Я работал над игрой почти два года и вёл дневник разработки в Telegram. В игре две концовки, до первой можно дойти примерно за 45 минут. В дневнике заданий можно свериться с тем, что ещё предстоит сделать. Игра доступна на русском и английском. Что вышло в итоге мне не очень нравится, возможно, когда-то в будущем сделаю именно то, что задумывалось изначально.</p>
+          <div class="gallery">
+            <div class="gallery-strip" id="shots-dementia">
+              <a href="https://img.itch.zone/aW1hZ2UvMzY5NzM2MS8yMjAwODkxMy5wbmc=/original/jyRfDf.png"><img src="screenshots/dementia-1.png" loading="lazy" alt="Dementia — снимок 1" data-alt-en="Dementia — screenshot 1"></a>
+              <a href="https://img.itch.zone/aW1hZ2UvMzY5NzM2MS8yMjAwMzgwMS5wbmc=/original/Gt6nce.png"><img src="screenshots/dementia-2.png" loading="lazy" alt="Dementia — снимок 2" data-alt-en="Dementia — screenshot 2"></a>
+              <a href="https://img.itch.zone/aW1hZ2UvMzY5NzM2MS8yMjAwMzc5OC5wbmc=/original/pFXEF6.png"><img src="screenshots/dementia-3.png" loading="lazy" alt="Dementia — снимок 3" data-alt-en="Dementia — screenshot 3"></a>
+              <a href="https://img.itch.zone/aW1hZ2UvMzY5NzM2MS8yMjAwMzc5Ny5wbmc=/original/ZfYLBj.png"><img src="screenshots/dementia-4.png" loading="lazy" alt="Dementia — снимок 4" data-alt-en="Dementia — screenshot 4"></a>
+              <a href="https://img.itch.zone/aW1hZ2UvMzY5NzM2MS8yMjAwMzc5Ni5wbmc=/original/RtrQd9.png"><img src="screenshots/dementia-5.png" loading="lazy" alt="Dementia — снимок 5" data-alt-en="Dementia — screenshot 5"></a>
+              <a href="https://img.itch.zone/aW1hZ2UvMzY5NzM2MS8yMjAxNzQ1MS5qcGc=/original/wfhPCD.jpg"><img src="screenshots/dementia-6.jpg" loading="lazy" alt="Dementia — снимок 6" data-alt-en="Dementia — screenshot 6"></a>
+            </div>
+            <button type="button" class="gallery-next" hidden aria-controls="shots-dementia" aria-label="Следующие снимки — Dementia" data-label-en="Next screenshots — Dementia">&gt;</button>
+          </div>
+        </article>
+        <article>
+          <a href="https://chaiteam.itch.io/sinsontheline" target="_blank" rel="noopener">
+            <h3>Sins On The Line <span aria-hidden="true">↗</span></h3>
+          </a>
+          <p data-en="Your customers are sins. Walk them to the right aisle, hear them out and help them through the self-checkout. Keep them waiting and the store’s rating drops. If it falls too far, you lose your job. There’s also an endless mode where you can play for a high score.">Ваши покупатели — грехи. Каждого нужно проводить в нужный отдел, выслушать и помочь на кассе самообслуживания. Если покупатели долго ждут, рейтинг магазина падает. Упадёт слишком низко — вас уволят. Ещё есть бесконечный режим, где можно сыграть на рекорд.</p>
+          <div class="gallery">
+            <div class="gallery-strip" id="shots-sins-on-the-line">
+              <a href="https://img.itch.zone/aW1hZ2UvNDA3MTA1OC8yODA4MzY1OC5naWY=/original/8BBWXF.gif"><img src="screenshots/sins-on-the-line-1.webp" loading="lazy" alt="Sins On The Line — снимок 1" data-alt-en="Sins On The Line — screenshot 1"></a>
+              <a href="https://img.itch.zone/aW1hZ2UvNDA3MTA1OC8yODA4Mzg4NS5naWY=/original/6FwmCI.gif"><img src="screenshots/sins-on-the-line-2.webp" loading="lazy" alt="Sins On The Line — снимок 2" data-alt-en="Sins On The Line — screenshot 2"></a>
+              <a href="https://img.itch.zone/aW1hZ2UvNDA3MTA1OC8yODA4NzY2MS5wbmc=/original/%2Ft50Kj.png"><img src="screenshots/sins-on-the-line-3.webp" loading="lazy" alt="Sins On The Line — снимок 3" data-alt-en="Sins On The Line — screenshot 3"></a>
+              <a href="https://img.itch.zone/aW1hZ2UvNDA3MTA1OC8yODA4NzY4OS5wbmc=/original/BdNDU7.png"><img src="screenshots/sins-on-the-line-4.webp" loading="lazy" alt="Sins On The Line — снимок 4" data-alt-en="Sins On The Line — screenshot 4"></a>
+              <a href="https://img.itch.zone/aW1hZ2UvNDA3MTA1OC8yODA4NzA0My5wbmc=/original/N3s0Vn.png"><img src="screenshots/sins-on-the-line-5.webp" loading="lazy" alt="Sins On The Line — снимок 5" data-alt-en="Sins On The Line — screenshot 5"></a>
+            </div>
+            <button type="button" class="gallery-next" hidden aria-controls="shots-sins-on-the-line" aria-label="Следующие снимки — Sins On The Line" data-label-en="Next screenshots — Sins On The Line">&gt;</button>
+          </div>
+        </article>
+      </div>
+      <p><a href="https://tbpotw.github.io/games/" data-en="Old game-archive ↗">Старый архив с играми ↗</a></p>
+      <aside>
+        <h3 data-en="Sewerage · In development">Sewerage · В разработке</h3>
+        <p data-en="In my new Unity horror game, you explore a sewer tunnel under flickering lamps. An odometer tracks how far you’ve walked. Remember to look around. Who knows what’s hiding in the dark?">В моём новом хорроре на Unity вы идёте по канализационному тоннелю под мерцающими лампами. Счётчик показывает, сколько вы уже прошли. Не забывайте оглядваться, потому что никто не знает, что прячется в темноте.</p>
+        <a href="https://t.me/GameDevInsights" data-en="Read the development diary ↗">Дневник разработки в Telegram ↗</a>
+      </aside>
     </section>
-
     <section id="contacts">
-  <h2>Контакты</h2>
-  <div class="socials">
-    <a href="https://github.com/TBPOTW" target="_blank" class="social github" title="GitHub">
-      <i class="fa-brands fa-github"></i>
-    </a>
-
-    <a href="mailto:mishch.dan@gmail.com" class="social email" title="Email">
-      <i class="fa-solid fa-envelope"></i>
-    </a>
-
-    <a href="https://t.me/GameDevInsights" target="_blank" class="social telegram" title="Telegram">
-      <i class="fa-brands fa-telegram"></i>
-    </a>
-
-    <a href="https://www.tiktok.com/@gamedever_1" target="_blank" class="social tiktok" title="TikTok">
-      <i class="fa-brands fa-tiktok"></i>
-    </a>
-  </div>
-</section>
-
+      <h2 data-en="Contact">Контакты</h2>
+      <div class="socials">
+        <a class="social github" href="https://github.com/TBPOTW" target="_blank" rel="noopener">
+          <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512"><!--! Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. --><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg>
+          <span class="contact-label">GitHub</span>
+        </a>
+        <a class="social envelope" href="mailto:mishch.dan@gmail.com">
+          <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. --><path d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4L236.8 313.6c11.4 8.5 27 8.5 38.4 0L492.8 150.4c12.1-9.1 19.2-23.3 19.2-38.4c0-26.5-21.5-48-48-48L48 64zM0 176L0 384c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-208L294.4 339.2c-22.8 17.1-54 17.1-76.8 0L0 176z"/></svg>
+          <span class="contact-label" data-en="Email">Электронная почта</span>
+        </a>
+        <a class="social telegram" href="https://t.me/GameDevInsights" target="_blank" rel="noopener">
+          <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512"><!--! Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. --><path d="M248,8C111.033,8,0,119.033,0,256S111.033,504,248,504,496,392.967,496,256,384.967,8,248,8ZM362.952,176.66c-3.732,39.215-19.881,134.378-28.1,178.3-3.476,18.584-10.322,24.816-16.948,25.425-14.4,1.326-25.338-9.517-39.287-18.661-21.827-14.308-34.158-23.215-55.346-37.177-24.485-16.135-8.612-25,5.342-39.5,3.652-3.793,67.107-61.51,68.335-66.746.153-.655.3-3.1-1.154-4.384s-3.59-.849-5.135-.5q-3.283.746-104.608,69.142-14.845,10.194-26.894,9.934c-8.855-.191-25.888-5.006-38.551-9.123-15.531-5.048-27.875-7.717-26.8-16.291q.84-6.7,18.45-13.7,108.446-47.248,144.628-62.3c68.872-28.647,83.183-33.623,92.511-33.789,2.052-.034,6.639.474,9.61,2.885a10.452,10.452,0,0,1,3.53,6.716A43.765,43.765,0,0,1,362.952,176.66Z"/></svg>
+          <span class="contact-label">Telegram</span>
+        </a>
+        <a class="social tiktok" href="https://www.tiktok.com/@gamedever_1" target="_blank" rel="noopener">
+          <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. --><path d="M448,209.91a210.06,210.06,0,0,1-122.77-39.25V349.38A162.55,162.55,0,1,1,185,188.31V278.2a74.62,74.62,0,1,0,52.23,71.18V0l88,0a121.18,121.18,0,0,0,1.86,22.17h0A122.18,122.18,0,0,0,381,102.39a121.43,121.43,0,0,0,67,20.14Z"/></svg>
+          <span class="contact-label">TikTok</span>
+        </a>
+      </div>
+    </section>
   </main>
-
-  <footer class="footer">
-    <p>© <span id="year"></span> Torie</p>
-  </footer>
-
-  <script src="script.js"></script>
+  <footer>© <span id="year"></span> Torie</footer>
 </body>
 </html>

@@ -1,28 +1,64 @@
-console.log("Сайт загружен! Добро пожаловать!");
+const languageButton = document.querySelector('#language');
+const themeButton = document.querySelector('#theme-toggle');
+const translated = document.querySelectorAll('[data-en]');
+for (const element of translated) element.dataset.ru = element.textContent;
+const screenshots = document.querySelectorAll('[data-alt-en]');
+const galleryButtons = document.querySelectorAll('.gallery-next');
+for (const image of screenshots) image.dataset.altRu = image.alt;
+for (const button of galleryButtons) button.dataset.labelRu = button.getAttribute('aria-label');
 
-const toggleButton = document.getElementById('theme-toggle');
-const body = document.body;
-const icon = document.getElementById('theme-icon');
-const yearElement = document.getElementById("year");
-
-
-// Проверяем сохранённую тему из localStorage
-let currentTheme = localStorage.getItem('theme') || 'light-theme';
-body.classList.add(currentTheme);
-if (yearElement) {
-  yearElement.textContent = new Date().getFullYear();
+function readSetting(key) {
+  try { return localStorage.getItem(key); } catch { return null; }
 }
 
+function saveSetting(key, value) {
+  try { localStorage.setItem(key, value); } catch { /* Settings still apply for this visit. */ }
+}
 
-// Переключение тем
-toggleButton.addEventListener('click', () => {
-  if (body.classList.contains('light-theme')) {
-    body.classList.replace('light-theme', 'dark-theme');
-    icon.setAttribute('d', 'M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z'); // Иконка луны
-    localStorage.setItem('theme', 'dark-theme');
-  } else {
-    body.classList.replace('dark-theme', 'light-theme');
-    icon.setAttribute('d', 'M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z'); // Иконка солнца
-    localStorage.setItem('theme', 'light-theme');
+function setLanguage(language) {
+  document.documentElement.lang = language;
+  for (const element of translated) element.textContent = element.dataset[language];
+  for (const image of screenshots) image.alt = language === 'ru' ? image.dataset.altRu : image.dataset.altEn;
+  for (const button of galleryButtons) {
+    button.setAttribute('aria-label', language === 'ru' ? button.dataset.labelRu : button.dataset.labelEn);
   }
+  languageButton.lang = language === 'ru' ? 'en' : 'ru';
+  languageButton.textContent = language === 'ru' ? 'English' : 'Русский';
+  themeButton.setAttribute('aria-label', language === 'ru' ? 'Тёмная тема' : 'Dark theme');
+}
+
+function setTheme(dark) {
+  document.body.classList.toggle('dark-theme', dark);
+  themeButton.setAttribute('aria-pressed', String(dark));
+}
+
+setLanguage(readSetting('language') === 'en' ? 'en' : 'ru');
+setTheme(readSetting('theme') === 'dark-theme');
+for (const button of galleryButtons) {
+  const strip = document.getElementById(button.getAttribute('aria-controls'));
+  const updateButton = () => {
+    button.hidden = strip.scrollWidth <= strip.clientWidth + 2;
+  };
+  new ResizeObserver(updateButton).observe(strip);
+  updateButton();
+  button.addEventListener('click', () => {
+    const atEnd = strip.scrollLeft + strip.clientWidth >= strip.scrollWidth - 2;
+    strip.scrollTo({
+      left: atEnd ? 0 : strip.scrollLeft + strip.clientWidth + parseFloat(getComputedStyle(strip).columnGap),
+      behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'
+    });
+  });
+}
+document.querySelector('#year').textContent = new Date().getFullYear();
+
+languageButton.addEventListener('click', () => {
+  const language = document.documentElement.lang === 'ru' ? 'en' : 'ru';
+  setLanguage(language);
+  saveSetting('language', language);
+});
+
+themeButton.addEventListener('click', () => {
+  const dark = !document.body.classList.contains('dark-theme');
+  setTheme(dark);
+  saveSetting('theme', dark ? 'dark-theme' : 'light-theme');
 });
