@@ -49,7 +49,6 @@ for (const button of galleryButtons) {
     });
   });
 }
-document.querySelector('#year').textContent = new Date().getFullYear();
 
 languageButton.addEventListener('click', () => {
   const language = document.documentElement.lang === 'ru' ? 'en' : 'ru';
