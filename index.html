@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title data-en="Daniil · Game portfolio">Даниил · Портфолио игр</title>
-  <link rel="stylesheet" href="style.css?v=d9a79dc">
+  <link rel="stylesheet" href="style.css?v=9">
   <link rel="icon" href="images/icon.png" type="image/png">
-  <script src="script.js?v=2" defer></script>
+  <script src="script.js?v=8" defer></script>
 </head>
 <body>
   <nav>
@@ -25,7 +25,23 @@
     <section id="home">
       <h1 data-en="Hi, I’m Daniil.">Привет, я Даниил.</h1>
       <p class="intro" data-en="I make short indie games in Unity.">Я делаю короткие инди-игры на Unity.</p>
-      <p data-en="I regularly take part in game jams to practise building prototypes quickly and meeting deadlines. I’m learning how to structure my projects and trying new things. I’m studying Python, C++ and C#.">Я регулярно участвую в геймджемах, чтобы научиться быстрее собирать прототипы и укладываться в сроки. Учусь продумывать архитектуру проектов и пробую новое. Изучаю Python, C++ и C#.</p>
+      <div class="profile-details">
+        <div>
+          <h2 data-en="General info">Обо мне</h2>
+          <p data-en="I focus on game architecture and see my projects through to release. I regularly take part in game jams, where I prototype mechanics and work with a team under tight deadlines.">Уделяю особое внимание архитектуре игр и довожу проекты до релиза. Регулярно участвую в геймджемах, где быстро прототипирую игровые механики и работаю в команде в сжатые сроки.</p>
+        </div>
+        <div>
+          <h2 data-en="Stack">Стек</h2>
+          <dl>
+            <dt data-en="Languages">Языки</dt>
+            <dd>C#, C++, Python</dd>
+            <dt>Unity</dt>
+            <dd>New Input System, ScriptableObject, NavMesh, Cinemachine, UI, TextMeshPro</dd>
+            <dt data-en="Version control">Контроль версий</dt>
+            <dd>Git, GitHub</dd>
+          </dl>
+        </div>
+      </div>
     </section>
     <section id="projects">
       <h2 data-en="Games">Игры</h2>
@@ -33,6 +49,10 @@
         <h3 data-en="Sewerage · In development">Sewerage · В разработке</h3>
         <p data-en="In my new Unity horror game, you explore a sewer tunnel under flickering lamps. A counter shows how far you’ve walked. Remember to look around. Who knows what’s hiding in the dark?">В моём новом хорроре на Unity вы исследуете канализационный тоннель под мерцающими лампами. Счётчик показывает, сколько вы уже прошли. Не забывайте оглядываться. Кто знает, что прячется в темноте?</p>
         <a href="https://t.me/GameDevInsights" data-en="Development diary on Telegram ↗">Дневник разработки в Telegram ↗</a>
+        <div class="game-actions">
+          <a href="https://chaiteam.itch.io/" target="_blank" rel="noopener">Itch.io</a>
+          <button type="button" data-source="sewerage" aria-haspopup="dialog">GitHub</button>
+        </div>
       </aside>
       <div class="games">
         <article>
@@ -49,6 +69,10 @@
               <a href="https://img.itch.zone/aW1hZ2UvNDA3MTA1OC8yODA4NzA0My5wbmc=/original/N3s0Vn.png"><img src="screenshots/sins-on-the-line-5.webp" loading="lazy" alt="Sins On The Line — снимок 5" data-alt-en="Sins On The Line — screenshot 5"></a>
             </div>
             <button type="button" class="gallery-next" hidden aria-controls="shots-sins-on-the-line" aria-label="Следующие снимки — Sins On The Line" data-label-en="Next screenshots — Sins On The Line">&gt;</button>
+          </div>
+          <div class="game-actions">
+            <a href="https://chaiteam.itch.io/sinsontheline" target="_blank" rel="noopener">Itch.io</a>
+            <button type="button" data-source="sins on the line" aria-haspopup="dialog">GitHub</button>
           </div>
         </article>
         <article>
@@ -67,6 +91,10 @@
             </div>
             <button type="button" class="gallery-next" hidden aria-controls="shots-dementia" aria-label="Следующие снимки — Dementia" data-label-en="Next screenshots — Dementia">&gt;</button>
           </div>
+          <div class="game-actions">
+            <a href="https://chaiteam.itch.io/dementia" target="_blank" rel="noopener">Itch.io</a>
+            <button type="button" data-source="dementia" aria-haspopup="dialog">GitHub</button>
+          </div>
         </article>
         <article>
           <a href="https://chaiteam.itch.io/rams-office" target="_blank" rel="noopener">
@@ -82,6 +110,9 @@
             </div>
             <button type="button" class="gallery-next" hidden aria-controls="shots-rams-office" aria-label="Следующие снимки — Rams office" data-label-en="Next screenshots — Rams office">&gt;</button>
           </div>
+          <div class="game-actions">
+            <a href="https://chaiteam.itch.io/rams-office" target="_blank" rel="noopener">Itch.io</a>
+          </div>
         </article>
         <article>
           <a href="https://chaiteam.itch.io/obunga" target="_blank" rel="noopener">
@@ -96,6 +127,10 @@
               <a href="https://img.itch.zone/aW1hZ2UvMjM3NTk3NS8xNDA3MDA5MS5wbmc=/original/guGYf7.png"><img src="screenshots/obunga-4.png" loading="lazy" alt="Night With Obunga — снимок 4" data-alt-en="Night With Obunga — screenshot 4"></a>
             </div>
             <button type="button" class="gallery-next" hidden aria-controls="shots-obunga" aria-label="Следующие снимки — Night With Obunga" data-label-en="Next screenshots — Night With Obunga">&gt;</button>
+          </div>
+          <div class="game-actions">
+            <a href="https://chaiteam.itch.io/obunga" target="_blank" rel="noopener">Itch.io</a>
+            <button type="button" data-source="night with obunga" aria-haspopup="dialog">GitHub</button>
           </div>
         </article>
         <article>
@@ -113,6 +148,9 @@
             </div>
             <button type="button" class="gallery-next" hidden aria-controls="shots-are-you-a-weapon" aria-label="Следующие снимки — Are You Weapon?" data-label-en="Next screenshots — Are You Weapon?">&gt;</button>
           </div>
+          <div class="game-actions">
+            <a href="https://chaiteam.itch.io/are-you-a-weapon" target="_blank" rel="noopener">Itch.io</a>
+          </div>
         </article>
         <article>
           <a href="https://chaiteam.itch.io/trip-to-the-pharmacy" target="_blank" rel="noopener">
@@ -129,6 +167,9 @@
             </div>
             <button type="button" class="gallery-next" hidden aria-controls="shots-trip-to-the-pharmacy" aria-label="Следующие снимки — Trip To The Pharmacy" data-label-en="Next screenshots — Trip To The Pharmacy">&gt;</button>
           </div>
+          <div class="game-actions">
+            <a href="https://chaiteam.itch.io/trip-to-the-pharmacy" target="_blank" rel="noopener">Itch.io</a>
+          </div>
         </article>
         <article>
           <a href="https://chaiteam.itch.io/winter-adventure" target="_blank" rel="noopener">
@@ -139,6 +180,9 @@
             <div class="gallery-strip" id="shots-winter-adventure">
               <a href="https://img.itch.zone/aW1hZ2UvMTg1NTg2OS8xMDg5NzY4MC5wbmc=/original/KgXUx1.png"><img src="screenshots/winter-adventure-1.png" loading="lazy" alt="Winter Adventure — снимок 1" data-alt-en="Winter Adventure — screenshot 1"></a>
             </div>
+          </div>
+          <div class="game-actions">
+            <a href="https://chaiteam.itch.io/winter-adventure" target="_blank" rel="noopener">Itch.io</a>
           </div>
         </article>
         <article>
@@ -153,6 +197,9 @@
               <a href="https://img.itch.zone/aW1hZ2UvMTYzMjkxNy85NTk5NzgxLnBuZw==/original/zesIT6.png"><img src="screenshots/2d-runner-3.png" loading="lazy" alt="2D Runner — снимок 3" data-alt-en="2D Runner — screenshot 3"></a>
             </div>
             <button type="button" class="gallery-next" hidden aria-controls="shots-2d-runner" aria-label="Следующие снимки — 2D Runner" data-label-en="Next screenshots — 2D Runner">&gt;</button>
+          </div>
+          <div class="game-actions">
+            <a href="https://chaiteam.itch.io/2d-runner" target="_blank" rel="noopener">Itch.io</a>
           </div>
         </article>
         <article>
@@ -174,9 +221,11 @@
             </div>
             <button type="button" class="gallery-next" hidden aria-controls="shots-banana-in-hell-escape" aria-label="Следующие снимки — Banana In Hell Escape" data-label-en="Next screenshots — Banana In Hell Escape">&gt;</button>
           </div>
+          <div class="game-actions">
+            <a href="https://chaiteam.itch.io/banana-in-hell-escape" target="_blank" rel="noopener">Itch.io</a>
+          </div>
         </article>
       </div>
-      <p><a href="https://tbpotw.github.io/games/" data-en="Old game archive ↗">Старый архив игр ↗</a></p>
     </section>
     <section id="contacts">
       <h2 data-en="Contact">Контакты</h2>
@@ -200,6 +249,21 @@
       </div>
     </section>
   </main>
-  <footer>© 2025 Torie</footer>
+  <dialog id="source-viewer" aria-labelledby="source-title">
+    <header>
+      <h3 id="source-title"></h3>
+      <form method="dialog"><button data-en="Close">Закрыть</button></form>
+    </header>
+    <template id="script-icon"><svg aria-hidden="true" focusable="false" width="24" height="28" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M4 2h10l6 6v18H4z M14 2v7h6 M9 13l-3 3 3 3 M15 13l3 3-3 3 M13 12l-2 8"/>
+</svg></template>
+    <template id="download-icon">
+      <svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/>
+      </svg>
+    </template>
+    <ul class="source-files"></ul>
+  </dialog>
+  <footer>© 2025 - <span id="year">2026</span> Torie</footer>
 </body>
 </html>

@@ -1,3 +1,4 @@
+document.querySelector('#year').textContent = new Date().getFullYear();
 const languageButton = document.querySelector('#language');
 const themeButton = document.querySelector('#theme-toggle');
 const translated = document.querySelectorAll('[data-en]');
@@ -61,3 +62,37 @@ themeButton.addEventListener('click', () => {
   setTheme(dark);
   saveSetting('theme', dark ? 'dark-theme' : 'light-theme');
 });
+
+const sourceFiles = {
+  'dementia': ['Monster.cs', 'NPC.cs', 'PlayerInteract.cs', 'quests.cs', 'RandomSpawner.cs'],
+  'night with obunga': ['AnxietyScript.cs', 'AnxietyUI.cs', 'Clock.cs', 'Energy.cs', 'GameController.cs', 'MonsterMove.cs', 'Switcher.cs'],
+  'sewerage': ['Chunk.cs', 'ChunkPlacer.cs', 'LampFlicker.cs', 'NotLooking.cs', 'OdometerUI.cs', 'PlayerInteract.cs', 'PlayerMove.cs'],
+  'sins on the line': ['AreasRandomizer.cs', 'ColorChanger.cs', 'MarkData.cs', 'MarkManager.cs', 'Npc.cs', 'ScoreUI.cs', 'TasksDifficultyBehaviour.cs']
+};
+
+const viewer = document.querySelector('#source-viewer');
+const scriptIcon = viewer.querySelector('#script-icon');
+const downloadIcon = viewer.querySelector('#download-icon');
+for (const button of document.querySelectorAll('[data-source]')) {
+  button.addEventListener('click', () => {
+    const folder = button.dataset.source;
+    const heading = button.closest('article, aside').querySelector('h3');
+    viewer.querySelector('h3').textContent = heading.textContent.split('·')[0].replace('↗', '').trim();
+    const files = sourceFiles[folder].map(name => {
+      const link = document.createElement('a');
+      link.href = './github/' + encodeURIComponent(folder) + '/' + encodeURIComponent(name);
+      link.download = name;
+      link.append(scriptIcon.content.cloneNode(true), name);
+      const download = link.cloneNode(false);
+      download.className = 'file-download';
+      download.title = (document.documentElement.lang === 'ru' ? 'Скачать ' : 'Download ') + name;
+      download.setAttribute('aria-label', download.title);
+      download.append(downloadIcon.content.cloneNode(true));
+      const item = document.createElement('li');
+      item.append(link, download);
+      return item;
+    });
+    viewer.querySelector('.source-files').replaceChildren(...files);
+    viewer.showModal();
+  });
+}
