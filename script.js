@@ -5,6 +5,8 @@ const translated = document.querySelectorAll('[data-en]');
 for (const element of translated) element.dataset.ru = element.textContent;
 const screenshots = document.querySelectorAll('[data-alt-en]');
 const galleryButtons = document.querySelectorAll('.gallery-next');
+const hintButtons = document.querySelectorAll('.task-hint');
+for (const button of hintButtons) button.dataset.labelRu = button.getAttribute('aria-label');
 for (const image of screenshots) image.dataset.altRu = image.alt;
 for (const button of galleryButtons) button.dataset.labelRu = button.getAttribute('aria-label');
 
@@ -20,7 +22,7 @@ function setLanguage(language) {
   document.documentElement.lang = language;
   for (const element of translated) element.textContent = element.dataset[language];
   for (const image of screenshots) image.alt = language === 'ru' ? image.dataset.altRu : image.dataset.altEn;
-  for (const button of galleryButtons) {
+  for (const button of [...galleryButtons, ...hintButtons]) {
     button.setAttribute('aria-label', language === 'ru' ? button.dataset.labelRu : button.dataset.labelEn);
   }
   languageButton.lang = language === 'ru' ? 'en' : 'ru';
@@ -35,6 +37,47 @@ function setTheme(dark) {
 
 setLanguage(readSetting('language') === 'en' ? 'en' : 'ru');
 setTheme(readSetting('theme') === 'dark-theme');
+let activeHint = null;
+function positionHint(button) {
+  button.parentElement.style.setProperty('--hint-x', button.offsetLeft + 'px');
+}
+
+function showHint(button) {
+  if (activeHint) document.getElementById(activeHint.getAttribute('aria-describedby')).hidden = true;
+  activeHint = button;
+  if (button) {
+    positionHint(button);
+    document.getElementById(button.getAttribute('aria-describedby')).hidden = false;
+  }
+}
+
+for (const button of hintButtons) {
+  button.addEventListener('pointerenter', event => {
+    if (event.pointerType !== 'touch') showHint(button);
+  });
+  button.addEventListener('pointerleave', event => {
+    if (event.pointerType !== 'touch' && activeHint === button) showHint(null);
+  });
+  button.addEventListener('focus', () => {
+    if (button.matches(':focus-visible')) showHint(button);
+  });
+  button.addEventListener('blur', () => {
+    if (activeHint === button) showHint(null);
+  });
+  button.addEventListener('pointerup', event => {
+    if (event.pointerType === 'touch') showHint(activeHint === button ? null : button);
+  });
+}
+document.addEventListener('pointerdown', event => {
+  if (activeHint && !activeHint.contains(event.target)) showHint(null);
+});
+window.addEventListener('resize', () => {
+  if (activeHint) positionHint(activeHint);
+});
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && activeHint) showHint(null);
+});
+
 for (const button of galleryButtons) {
   const strip = document.getElementById(button.getAttribute('aria-controls'));
   const updateButton = () => {

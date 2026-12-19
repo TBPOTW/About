@@ -46,7 +46,14 @@
     <section id="projects">
       <h2 data-en="Games">Игры</h2>
       <aside>
-        <h3 data-en="Sewerage · In development">Sewerage · В разработке</h3>
+        <div class="project-heading">
+          <h3 data-en="Sewerage · In development">Sewerage · В разработке</h3>
+          <button type="button" class="task-hint" aria-label="Задачи разработки — Sewerage" data-label-en="Development tasks — Sewerage" aria-describedby="tasks-sewerage">?</button>
+          <div class="task-tooltip" id="tasks-sewerage" role="tooltip" hidden>
+            <div><strong data-en="Role:">Роль:</strong> Unity • C#</div>
+            <div><strong data-en="Architecture and systems">Архитектура и системы</strong> — <span data-en="ChunkPlacer aligns tunnel prefabs by their entry and exit points as the player advances.">ChunkPlacer стыкует префабы секций по точкам входа и выхода по мере движения игрока.</span></div>
+          </div>
+        </div>
         <p data-en="In my new Unity horror game, you explore a sewer tunnel under flickering lamps. A counter shows how far you’ve walked. Remember to look around. Who knows what’s hiding in the dark?">В моём новом хорроре на Unity вы исследуете канализационный тоннель под мерцающими лампами. Счётчик показывает, сколько вы уже прошли. Не забывайте оглядываться. Кто знает, что прячется в темноте?</p>
         <a href="https://t.me/GameDevInsights" data-en="Development diary on Telegram ↗">Дневник разработки в Telegram ↗</a>
         <div class="game-actions">
@@ -56,9 +63,16 @@
       </aside>
       <div class="games">
         <article>
-          <a href="https://chaiteam.itch.io/sinsontheline" target="_blank" rel="noopener">
-            <h3>Sins On The Line <span aria-hidden="true">↗</span></h3>
-          </a>
+          <div class="project-heading">
+            <a href="https://chaiteam.itch.io/sinsontheline" target="_blank" rel="noopener">
+              <h3>Sins On The Line <span aria-hidden="true">↗</span></h3>
+            </a>
+            <button type="button" class="task-hint" aria-label="Задачи разработки — Sins On The Line" data-label-en="Development tasks — Sins On The Line" aria-describedby="tasks-sins-on-the-line">?</button>
+            <div class="task-tooltip" id="tasks-sins-on-the-line" role="tooltip" hidden>
+              <div><strong data-en="Role:">Роль:</strong> Unity • C#</div>
+              <div><strong data-en="Architecture and systems">Архитектура и системы</strong> — <span data-en="NavMeshAgent moves customers between aisles. A separate difficulty component configures their tasks.">NavMeshAgent ведёт покупателей между отделами. Отдельный компонент задаёт сложность заданий.</span></div>
+            </div>
+          </div>
           <p data-en="Your customers are sins. Show each one to the right aisle, hear them out and help them use the self-checkout. Keep them waiting and the store’s rating drops. If it falls too far, you lose your job. There’s also an endless mode where you can play for a high score.">Ваши покупатели — грехи. Проводите каждого в нужный отдел, выслушайте его и помогите ему на кассе самообслуживания. Если покупатели долго ждут, рейтинг магазина падает. Упадёт слишком низко — вас уволят. Ещё есть бесконечный режим, где можно сыграть на рекорд.</p>
           <div class="gallery">
             <div class="gallery-strip" id="shots-sins-on-the-line">
@@ -76,9 +90,16 @@
           </div>
         </article>
         <article>
-          <a href="https://chaiteam.itch.io/dementia" target="_blank" rel="noopener">
-            <h3>Dementia <span aria-hidden="true">↗</span></h3>
-          </a>
+          <div class="project-heading">
+            <a href="https://chaiteam.itch.io/dementia" target="_blank" rel="noopener">
+              <h3>Dementia <span aria-hidden="true">↗</span></h3>
+            </a>
+            <button type="button" class="task-hint" aria-label="Задачи разработки — Dementia" data-label-en="Development tasks — Dementia" aria-describedby="tasks-dementia">?</button>
+            <div class="task-tooltip" id="tasks-dementia" role="tooltip" hidden>
+              <div><strong data-en="Role:">Роль:</strong> Unity • C#</div>
+              <div><strong data-en="Architecture and systems">Архитектура и системы</strong> — <span data-en="Raycasts detect objects within reach. The quest journal tracks objectives, while NavMeshAgent handles NPC movement.">Raycast определяет объекты в пределах досягаемости. Журнал отслеживает цели квестов, а NavMeshAgent управляет перемещением NPC.</span></div>
+            </div>
+          </div>
           <p data-en="In this psychological horror game, familiar objects disappear or change places. I spent nearly two years on it and kept a development diary on Telegram. The game has two endings. It takes about 45 minutes to reach either one. Check your journal to see what you still need to do. The game is playable in English and Russian. I learned a lot from making this game.">В этом психологическом хорроре привычные вещи начинают исчезать или менять место. Я работал над игрой почти два года и вёл дневник разработки в Telegram. В игре две концовки. До каждой можно дойти примерно за 45 минут. Загляните в дневник заданий, чтобы узнать, что ещё предстоит сделать. Игра доступна на русском и английском. Работа над этой игрой многому меня научила.</p>
           <div class="gallery">
             <div class="gallery-strip" id="shots-dementia">
@@ -97,9 +118,16 @@
           </div>
         </article>
         <article>
-          <a href="https://chaiteam.itch.io/rams-office" target="_blank" rel="noopener">
-            <h3>Rams office <span aria-hidden="true">↗</span></h3>
-          </a>
+          <div class="project-heading">
+            <a href="https://chaiteam.itch.io/rams-office" target="_blank" rel="noopener">
+              <h3>Rams office <span aria-hidden="true">↗</span></h3>
+            </a>
+            <button type="button" class="task-hint" aria-label="Задачи разработки — Rams office" data-label-en="Development tasks — Rams office" aria-describedby="tasks-rams-office">?</button>
+            <div class="task-tooltip" id="tasks-rams-office" role="tooltip" hidden>
+              <div><strong data-en="Role:">Роль:</strong> Unity • C#</div>
+              <div><strong data-en="Architecture and systems">Архитектура и системы</strong> — <span data-en="The mechanics made were hiding under desks, patrolling, and chasing the player.">Реализованы механики укрытий, патрулирования, преследование игрока.</span></div>
+            </div>
+          </div>
           <p data-en="On your first day at a failing company, you discover that employees have been disappearing. The boss blames automation. My team and I built this office horror game in three days for a game jam. Some desks have enough room underneath to hide.">В первый рабочий день в компании, у которой дела идут плохо, вы узнаёте, что сотрудники исчезают. Начальник объясняет всё автоматизацией. Мы с командой сделали этот офисный хоррор за три дня для геймджема. Под некоторыми столами можно спрятаться.</p>
           <div class="gallery">
             <div class="gallery-strip" id="shots-rams-office">
@@ -115,9 +143,16 @@
           </div>
         </article>
         <article>
-          <a href="https://chaiteam.itch.io/obunga" target="_blank" rel="noopener">
-            <h3>Night With Obunga <span aria-hidden="true">↗</span></h3>
-          </a>
+          <div class="project-heading">
+            <a href="https://chaiteam.itch.io/obunga" target="_blank" rel="noopener">
+              <h3>Night With Obunga <span aria-hidden="true">↗</span></h3>
+            </a>
+            <button type="button" class="task-hint" aria-label="Задачи разработки — Night With Obunga" data-label-en="Development tasks — Night With Obunga" aria-describedby="tasks-night-with-obunga">?</button>
+            <div class="task-tooltip" id="tasks-night-with-obunga" role="tooltip" hidden>
+              <div><strong data-en="Role:">Роль:</strong> Unity • C#</div>
+              <div><strong data-en="Architecture and systems">Архитектура и системы</strong> — <span data-en="Separate components control monster movement, camera switching and the clock that ends the shift at 7 a.m.">Отдельные компоненты управляют движением монстра, переключением камер и часами, которые завершают смену в семь утра.</span></div>
+            </div>
+          </div>
           <p data-en="Five Nights at Freddy’s inspired my first 3D game. Obunga has sneaked into the house. Watch ten cameras and decide when to hide in the wardrobe to make it to 7 a.m. Development took two or three weeks. If Obunga appears on camera nine, switch off the lights and your flashlight before hiding. I’m thinking about making a remaster.">На мою первую 3D-игру меня вдохновила Five Nights at Freddy’s. Обунга пробрался в дом. До семи утра нужно следить за десятью камерами и вовремя прятаться в шкафу. Разработка заняла две-три недели. Если Обунга появился на девятой камере, погасите свет и выключите фонарик, прежде чем спрятаться. Подумываю сделать ремастер.</p>
           <div class="gallery">
             <div class="gallery-strip" id="shots-obunga">
@@ -134,9 +169,16 @@
           </div>
         </article>
         <article>
-          <a href="https://chaiteam.itch.io/are-you-a-weapon" target="_blank" rel="noopener">
-            <h3>Are You Weapon? <span aria-hidden="true">↗</span></h3>
-          </a>
+          <div class="project-heading">
+            <a href="https://chaiteam.itch.io/are-you-a-weapon" target="_blank" rel="noopener">
+              <h3>Are You Weapon? <span aria-hidden="true">↗</span></h3>
+            </a>
+            <button type="button" class="task-hint" aria-label="Задачи разработки — Are You Weapon?" data-label-en="Development tasks — Are You Weapon?" aria-describedby="tasks-are-you-weapon">?</button>
+            <div class="task-tooltip" id="tasks-are-you-weapon" role="tooltip" hidden>
+              <div><strong data-en="Role:">Роль:</strong> Unity • C# • 2D</div>
+              <div><strong data-en="Architecture and systems">Архитектура и системы</strong> — <span data-en="Enemy encounters run in waves. Several weapons support firing and reloading.">Противники появляются волнами. Для нескольких видов оружия реализованы стрельба и перезарядка.</span></div>
+            </div>
+          </div>
           <p data-en="Fight off as many waves as you can and make time to reload. I made this game in three days for a game jam. Use W and S to move, left-click to fire and press E to reload. There are several weapons to choose from.">Постарайтесь отбить как можно больше волн противников и успевайте перезаряжаться. Игру я сделал за три дня для геймджема. Двигайтесь клавишами W и S, стреляйте левой кнопкой мыши и нажимайте E для перезарядки. Есть несколько видов оружия.</p>
           <div class="gallery">
             <div class="gallery-strip" id="shots-are-you-a-weapon">
@@ -153,9 +195,16 @@
           </div>
         </article>
         <article>
-          <a href="https://chaiteam.itch.io/trip-to-the-pharmacy" target="_blank" rel="noopener">
-            <h3>Trip To The Pharmacy <span aria-hidden="true">↗</span></h3>
-          </a>
+          <div class="project-heading">
+            <a href="https://chaiteam.itch.io/trip-to-the-pharmacy" target="_blank" rel="noopener">
+              <h3>Trip To The Pharmacy <span aria-hidden="true">↗</span></h3>
+            </a>
+            <button type="button" class="task-hint" aria-label="Задачи разработки — Trip To The Pharmacy" data-label-en="Development tasks — Trip To The Pharmacy" aria-describedby="tasks-trip-to-the-pharmacy">?</button>
+            <div class="task-tooltip" id="tasks-trip-to-the-pharmacy" role="tooltip" hidden>
+              <div><strong data-en="Role:">Роль:</strong> Unity • C# • 2D</div>
+              <div><strong data-en="Architecture and systems">Архитектура и системы</strong> — <span data-en="A timer limits the medicine search. Character selection lets the player choose whom to play.">Таймер ограничивает время на поиск лекарства. Система выбора персонажа позволяет сменить героя.</span></div>
+            </div>
+          </div>
           <p data-en="You’ve run out of medicine and have little time to find more. As you visit the pharmacies, you uncover the secrets of a small town. I made this game in three days. An update added a choice of playable characters.">Лекарство закончилось, а времени на поиски мало. Игрок обходит аптеки и по пути раскрывает секреты маленького города. На разработку ушло три дня. В обновлении появилась возможность выбрать персонажа.</p>
           <div class="gallery">
             <div class="gallery-strip" id="shots-trip-to-the-pharmacy">
@@ -172,9 +221,16 @@
           </div>
         </article>
         <article>
-          <a href="https://chaiteam.itch.io/winter-adventure" target="_blank" rel="noopener">
-            <h3>Winter Adventure <span aria-hidden="true">↗</span></h3>
-          </a>
+          <div class="project-heading">
+            <a href="https://chaiteam.itch.io/winter-adventure" target="_blank" rel="noopener">
+              <h3>Winter Adventure <span aria-hidden="true">↗</span></h3>
+            </a>
+            <button type="button" class="task-hint" aria-label="Задачи разработки — Winter Adventure" data-label-en="Development tasks — Winter Adventure" aria-describedby="tasks-winter-adventure">?</button>
+            <div class="task-tooltip" id="tasks-winter-adventure" role="tooltip" hidden>
+              <div><strong data-en="Role:">Роль:</strong> Unity • C# • 2D</div>
+              <div><strong data-en="Architecture and systems">Архитектура и системы</strong> — <span data-en="Two platforming levels combine gift pickups with a spoon-throwing attack.">На двух уровнях платформера работают механики сбора подарков и атаки броском ложки.</span></div>
+            </div>
+          </div>
           <p data-en="An evil Father Frost has stolen the New Year holiday. To bring it back, you’ll need to clear two levels, collect presents and learn to throw spoons. I had about ten hours to make this platformer for a winter game jam.">Злой Дед Мороз украл Новый год. Чтобы вернуть праздник, предстоит пройти два уровня, собрать подарки и научиться метать ложки. Этот платформер я сделал для зимнего геймджема. На разработку у меня было около десяти часов.</p>
           <div class="gallery">
             <div class="gallery-strip" id="shots-winter-adventure">
@@ -186,9 +242,16 @@
           </div>
         </article>
         <article>
-          <a href="https://chaiteam.itch.io/2d-runner" target="_blank" rel="noopener">
-            <h3>2D Runner <span aria-hidden="true">↗</span></h3>
-          </a>
+          <div class="project-heading">
+            <a href="https://chaiteam.itch.io/2d-runner" target="_blank" rel="noopener">
+              <h3>2D Runner <span aria-hidden="true">↗</span></h3>
+            </a>
+            <button type="button" class="task-hint" aria-label="Задачи разработки — 2D Runner" data-label-en="Development tasks — 2D Runner" aria-describedby="tasks-2d-runner">?</button>
+            <div class="task-tooltip" id="tasks-2d-runner" role="tooltip" hidden>
+              <div><strong data-en="Role:">Роль:</strong> Unity • C# • 2D</div>
+              <div><strong data-en="Architecture and systems">Архитектура и системы</strong> — <span data-en="The runner builds obstacle sections at runtime, extending the track as the player advances.">Новые участки с препятствиями генерируются во время забега и продлевают трассу по мере движения игрока.</span></div>
+            </div>
+          </div>
           <p data-en="An alien runs an endless obstacle course. I spent two or three days making this runner and learning how to generate the track as the player moves.">Инопланетянин бежит по бесконечной трассе и уворачивается от препятствий. За два-три дня работы над этим раннером я впервые разобрался, как генерировать трассу прямо во время забега.</p>
           <div class="gallery">
             <div class="gallery-strip" id="shots-2d-runner">
@@ -203,9 +266,16 @@
           </div>
         </article>
         <article>
-          <a href="https://chaiteam.itch.io/banana-in-hell-escape" target="_blank" rel="noopener">
-            <h3>Banana In Hell Escape <span aria-hidden="true">↗</span></h3>
-          </a>
+          <div class="project-heading">
+            <a href="https://chaiteam.itch.io/banana-in-hell-escape" target="_blank" rel="noopener">
+              <h3>Banana In Hell Escape <span aria-hidden="true">↗</span></h3>
+            </a>
+            <button type="button" class="task-hint" aria-label="Задачи разработки — Banana In Hell Escape" data-label-en="Development tasks — Banana In Hell Escape" aria-describedby="tasks-banana-in-hell-escape">?</button>
+            <div class="task-tooltip" id="tasks-banana-in-hell-escape" role="tooltip" hidden>
+              <div><strong data-en="Role:">Роль:</strong> Unity • C# • 2D</div>
+              <div><strong data-en="Architecture and systems">Архитектура и системы</strong> — <span data-en="Player movement supports jumping and ladder climbing. The UI includes a skin shop and an enemy guide.">Контроллер персонажа поддерживает прыжки и подъём по лестницам. В интерфейсе есть магазин скинов и справочник противников.</span></div>
+            </div>
+          </div>
           <p data-en="My first published game took two days to make. A banana jumps between platforms and climbs ladders in search of a portal. The review took so long that the game missed the jam listing. Later I added a skin shop and a guide to the enemies.">Свою первую опубликованную игру я сделал за два дня. Банан прыгает между платформами и взбирается по лестницам в поисках портала. Модерация затянулась, и игра так и не попала в список работ джема. Позже я добавил магазин скинов и справочник по врагам.</p>
           <div class="gallery">
             <div class="gallery-strip" id="shots-banana-in-hell-escape">
